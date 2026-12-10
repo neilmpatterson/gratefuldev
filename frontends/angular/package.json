@@ -24,7 +24,7 @@
     "ajv": ">=8.18.0"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "^1.9.0",
+    "@analogjs/vite-plugin-angular": "^3.1.0",
     "@angular/build": "^18.2.0",
     "@angular/compiler": "^18.2.0",
     "@angular/compiler-cli": "^18.2.0",
